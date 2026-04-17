@@ -1,2 +1,0 @@
-# my-website
-A SCHOOL PROJECT MIND GUARD
