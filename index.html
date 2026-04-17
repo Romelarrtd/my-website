@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Mental Health Monitoring System</title>
 
 <style>
@@ -90,6 +90,7 @@ section {
   border-radius: 12px;
   border: 1px solid #333;
   box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  text-align: center;
 }
 
 /* GRID */
@@ -142,6 +143,13 @@ button:hover {
 h2 {
   color: #111;
 }
+
+/* Product Image Style */
+.product-image {
+  max-width: 300px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
 </style>
 
 </head>
@@ -153,6 +161,7 @@ h2 {
   <nav>
     <a href="#about">About</a>
     <a href="#features">Features</a>
+    <a href="#product">Product</a>
     <a href="#benefits">Benefits</a>
     <a href="#contact">Contact</a>
   </nav>
@@ -185,6 +194,20 @@ h2 {
   </div>
 </section>
 
+<!-- New Product Section with base64 embedded image -->
+<section id="product">
+  <h2>Our Device</h2>
+  <div class="card">
+    <img 
+      src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QCcRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAAABHb29nbGUAAAAnAAQAAAABAAAALOadAAUAAAABAAAAPAAAAAAAAAABUKAAAAAoAAAAGAAAABAAAAP/2wBDAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQH/wAALCAABAAEBAREA/8QAGQABAQEBAQEAAAAAAAAAAAAAAQIDBAUG/8QAORAAAgEDAgMFBgYDAAAAAAAAAQIDEQAEEiExBRNBUXEUIjJhkaGx8BRC0fGBkqLhFiMkM1Lh/8QAGQEAAwEBAQAAAAAAAAAAAAAAAQIDBAAF/8QAJREAAgICAgEEAwAAAAAAAAAAAQIDAQQREgUUMRMhQVETIjKB/9oADAMBAAIRAxEAPwDWooooA//Z" 
+      alt="Mind Guard Headband" 
+      class="product-image" />
+    <p>
+      The Mind Guard Headband is an advanced wearable device designed to continuously monitor brain activity and emotional patterns. It syncs seamlessly with our AI system to provide real-time mental health insights and alerts.
+    </p>
+  </div>
+</section>
+
 <section id="benefits">
   <h2>Why This Matters</h2>
 
@@ -200,15 +223,15 @@ h2 {
   <h2>Contact Us</h2>
 
   <form onsubmit="sendMessage(event)">
-    <input type="text" placeholder="Your Name" required>
-    <input type="email" placeholder="Your Email" required>
+    <input type="text" placeholder="Your Name" required />
+    <input type="email" placeholder="Your Email" required />
     <textarea placeholder="Your Message" required></textarea>
     <button type="submit">Send Message</button>
   </form>
 
   <p id="msg"></p>
 
-  <br>
+  <br />
   <p>Email: artdestinado@gmail.com</p>
   <p>Phone: 09676129393</p>
 </section>
